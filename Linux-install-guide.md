@@ -1,4 +1,6 @@
 # General Setup
+Make sure [NodeJS](https://nodejs.org/en/download/) is installed
+
 Download the latest release [here](https://github.com/koningcool/F1MV-Lights-Integration/releases) from the GitHub releases page.
 
 Install the AppImage (If the application did not launch after install, launch it, and close it 5 seconds after launch)
