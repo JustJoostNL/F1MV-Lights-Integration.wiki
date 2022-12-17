@@ -1,7 +1,7 @@
 # General Setup
 Download the latest release [here](https://github.com/koningcool/F1MV-Lights-Integration/releases) from the GitHub releases page.
 
-Install the AppImage (If the application did not launch after install, launch it, and close it 3 seconds after launch)
+Install the AppImage (If the application did not launch after install, launch it, and close it 35 seconds after launch)
 
 Open the file manager and go to this: `~/.config/F1MV-Lights-Integration`
 
