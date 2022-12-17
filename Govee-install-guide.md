@@ -8,8 +8,9 @@
 
 - For every light/ledstrip you want to use:
 
-- Go to the settings of the light/ledstrip
+      - Go to the settings of the light/ledstrip
 
-- Make sure "LAN Control" is enabled
+      - Make sure "LAN Control" is enabled
+
 
 - Launch/Relaunch the app!
