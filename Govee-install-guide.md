@@ -2,7 +2,7 @@
 
 **This only works for Govee devices that have WiFi, this does not work for devices with only bluetooth**
 
-- Make sure in the config.json the goveeDisable is false
+- Make sure in the config.json the goveeDisable setting is false
 
 - Open the Govee app on your mobile device
 
