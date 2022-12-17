@@ -1,7 +1,7 @@
 # General Setup
 Make sure [NodeJS](https://nodejs.org/en/download/) is installed
 
-Download the latest release [here](https://github.com/koningcool/F1MV-Lights-Integration/releases) from the GitHub releases page.
+Download the latest release of F1MV-Lights-Integration [here](https://github.com/koningcool/F1MV-Lights-Integration/releases) from the GitHub releases page.
 
 Double click the exe file to install the program (If the application did not launch after install, launch it, and close it 5 seconds after launch)
 
