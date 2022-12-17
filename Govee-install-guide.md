@@ -1,0 +1,15 @@
+# Govee Lights Install Guide
+
+**This only works for Govee devices that have WiFi, this does not work for devices with only bluetooth**
+
+- Make sure in the config.json the goveeDisable is false
+
+- Open the Govee app on your mobile device
+
+- For every light/ledstrip you want to use:
+
+- Go to the settings of the light/ledstrip
+
+- Make sure "LAN Control" is enabled
+
+- Launch/Relaunch the app!
