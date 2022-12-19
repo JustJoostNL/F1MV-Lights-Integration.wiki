@@ -5,7 +5,12 @@ Download the latest release of F1MV-Lights-Integration [here](https://github.com
 
 Double click the dmg and drag it to the application folder (If the application did not launch after install, launch it, and close it 5 seconds after launch)
 
-Open the finder and open this file path `~/Library/Application Support/F1MV-Lights-Integration`
+Open the Finder
+Click on the 'Go' menu in the top menu bar.
+Hold down the 'Option' key on the keyboard
+'Library' should appear in the menu between 'Home' and 'Computer'
+There you will find the 'Application Support' folder.
+Open the F1MV-Lights-Integration folder
 
 Open config.json with a text editor
 
