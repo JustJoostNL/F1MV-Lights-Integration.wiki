@@ -13,7 +13,7 @@ Hold down the 'Option' key on the keyboard
 
 'Library' should appear in the menu between 'Home' and 'Computer'
 
-There you will find the 'Application Support' folder.
+Open the 'Application Support' folder.
 
 Open the F1MV-Lights-Integration folder
 
