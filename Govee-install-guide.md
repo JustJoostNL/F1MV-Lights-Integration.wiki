@@ -1,6 +1,6 @@
 # Govee Lights Install Guide
 
-**This only works for Govee devices that have WiFi, this does not work for devices with only bluetooth**
+**This only works for Govee devices that have WiFi, this does not work for devices that only support bluetooth**
 
 - Make sure in the config.json the goveeDisable setting is false
 
