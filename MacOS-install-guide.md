@@ -23,6 +23,9 @@ Open config.json with a text editor
 
 # Further setup
 
+## Philips Hue
+- If you have Philips Hue lights click [here](https://github.com/koningcool/F1MV-Lights-Integration/wiki/Philips-Hue-install-guide)
+
 ## Ikea
 - If you have Ikea lights click [here](https://github.com/koningcool/F1MV-Lights-Integration/wiki/Ikea-install-guide)
 
