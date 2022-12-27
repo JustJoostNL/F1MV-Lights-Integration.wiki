@@ -1,4 +1,7 @@
 # General Setup
+
+_**DISCLAIMER: THERE WILL BE A SMARTSCREEN POP-UP SAYING THAT THIS SOFTWARE IS UNSAFE, THIS IS TOTALLY NOT TRUE, ALSO EVERYTHING IS OPEN-SOURCE.**_
+
 Make sure [NodeJS](https://nodejs.org/en/download/) is installed
 
 Download the latest release of F1MV-Lights-Integration [here](https://github.com/koningcool/F1MV-Lights-Integration/releases) from the GitHub releases page.
