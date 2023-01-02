@@ -22,6 +22,9 @@ Open config.json with a text editor
 ## Ikea
 - If you have Ikea lights click [here](https://github.com/koningcool/F1MV-Lights-Integration/wiki/Ikea-install-guide)
 
+## Nanoleaf
+- If you have Nanoleaf lights click [here](https://github.com/koningcool/F1MV-Lights-Integration/wiki/Nanoleaf-install-guide)
+
 ## Govee
 - If you have Govee lights click [here](https://github.com/koningcool/F1MV-Lights-Integration/wiki/Govee-install-guide)
 
