@@ -2,8 +2,6 @@
 
 - Open the app, and go to the settings
 
-- Click on the "Load values from config" button
-
 - Scroll down until you see the "Hue Settings" section
 
 - Make sure the "Disable Hue integration" setting is not toggled
@@ -13,8 +11,6 @@
 - Click the "Restart App" button
 
 - Open the app, and go to the settings
-
-- Click on the "Load values from config" button
 
 - Click the "Link Hue Bridge (first time)" button, and wait until you see a message appear in the top-right corner
 
