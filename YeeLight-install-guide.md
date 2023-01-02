@@ -2,9 +2,9 @@
 
 - Open the F1MV-Lights-Integration App, and in the top right corner, click settings.
 
-- Make sure that YeeLight Integration Disabled is false
-
 - Scroll down until you see "YeeLight Settings"
+
+- Make sure that YeeLight Integration Disabled is false
 
 - Open the YeeLight app on your mobile device
 
