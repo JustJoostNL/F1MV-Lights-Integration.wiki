@@ -6,6 +6,4 @@
 
 - Start the OpenRGB server, you can do this by clicking the SDK server tab in the OpenRGB app, and then click start.
 
-- Scroll all the way down to the bottom in F1MV-Lights-Integration and click save settings
-
-- Click restart app
+- Restart the app or click the (re)connect button.
