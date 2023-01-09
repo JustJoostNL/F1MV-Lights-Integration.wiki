@@ -12,6 +12,8 @@
 
 - Open the app, and go to the settings
 
+- On your Hue Bridge, press the link button
+
 - Click the "Link Hue Bridge (first time)" button, and wait until you see a message appear in the top-right corner
 
 - Click the button "Get Device ID's", you will see a new window with a list of devices and there ID's
