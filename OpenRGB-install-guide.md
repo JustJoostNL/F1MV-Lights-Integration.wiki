@@ -4,6 +4,8 @@
 
 - Make sure the IP/Host and port do match with the ones in the OpenRGB app (in the SDK server tab)
 
-- Scroll all the way down to the bottom and click save settings
+- Start the OpenRGB server, you can do this by clicking the SDK server tab in the OpenRGB app, and then click start.
+
+- Scroll all the way down to the bottom in F1MV-Lights-Integration and click save settings
 
 - Click restart app
