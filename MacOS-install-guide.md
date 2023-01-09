@@ -17,7 +17,7 @@ Open the 'Application Support' folder.
 
 Open the F1MV-Lights-Integration folder
 
-Open config.json with a text editor
+Open settings.json with a text editor
 
 - Change Live Timing URL to the IP of the system where F1MV is running (default is localhost)
 
